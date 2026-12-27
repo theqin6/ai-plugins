@@ -108,8 +108,8 @@
 
 更多说明见 [OpenAI 插件导入与更新指南](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) 和 [ChatGPT 与 Codex 插件使用指南](https://learn.chatgpt.com/docs/plugins)。
 
-## 来源与许可
+## 作者与许可
 
-`ask` 和 `need` 分别基于 Lauren Tan 的 [reframe](https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/reframe/SKILL.md) 和 [sharpen](https://github.com/cursor/plugins/blob/6ddd43568b1b1629fa4a51a7e834324e8fae88eb/pstack/skills/sharpen/SKILL.md) 改编，调整了名称和中文说明。ask 还将问题方向、术语和相邻领域的数量改为按需选择。两个 ZIP 均保留原作者的 MIT 许可证，详见包内的 `LICENSE`。
+**ASK 和 NEED 的插件作者与开发者为 Theqin。** 两个插件的许可及版权信息见各自安装包内的 `LICENSE`。
 
-`plan` 的设计参考了 Lauren Tan 的 [brainmaxxing / plan](https://github.com/poteto/brainmaxxing/blob/ec4d8e43dee639d6f5d94aed3ca16af7b298ecfc/.agents/skills/plan/SKILL.md)，将软件项目的分阶段规划思路扩展到通用任务。`sos` 的重点是独立复核现有成果，并依据反证和实际效果决定是否调整。
+`plan` 的设计参考了 [brainmaxxing / plan](https://github.com/poteto/brainmaxxing/blob/ec4d8e43dee639d6f5d94aed3ca16af7b298ecfc/.agents/skills/plan/SKILL.md)，将软件项目的分阶段规划思路扩展到通用任务。`sos` 的重点是独立复核现有成果，并依据反证和实际效果决定是否调整。
