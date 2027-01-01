@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | **@ask · 理解问题** | 不知道怎么问时，帮你理清专业概念，重新组织提问。 | [ask 1.0.6（ZIP）](https://raw.githubusercontent.com/theqin6/ai-plugins/main/ask-1.0.6.zip) |
 | **@need · 完善需求** | 需求不明确或担心遗漏时，帮你补全细节，明确任务要求。 | [need 1.0.3（ZIP）](https://raw.githubusercontent.com/theqin6/ai-plugins/main/need-1.0.3.zip) |
-| **@plan · 制定方案** | 目标明确但不知如何推进时，帮你比较方案、识别风险、安排步骤。 | [plan 1.1.0（ZIP）](https://raw.githubusercontent.com/theqin6/ai-plugins/main/plan-1.1.0.zip) |
+| **@plan · 制定方案** | 比较方案，判断哪些细节要先定、哪些可以稍后再谈。 | [plan 1.1.1（ZIP）](https://raw.githubusercontent.com/theqin6/ai-plugins/main/plan-1.1.1.zip) |
 | **@sos · 破解困局** | 进展不顺、反复返工或偏离目标时，帮你找出根因，给出解决方案。 | [sos 1.2.1（ZIP）](https://raw.githubusercontent.com/theqin6/ai-plugins/main/sos-1.2.1.zip) |
 | **@review · 通用审计** | 独立核对需求和证据，判断哪些问题必须修改、哪些值得保留。 | [review 1.0.0（ZIP）](https://raw.githubusercontent.com/theqin6/ai-plugins/main/review-1.0.0.zip) |
 | **@explore · 探索未知** | 从真实线索中发现被忽略的问题和机会，给出低成本验证方法。 | [explore 1.0.0（ZIP）](https://raw.githubusercontent.com/theqin6/ai-plugins/main/explore-1.0.0.zip) |
@@ -68,7 +68,7 @@
 
 ### @plan · 制定方案
 
-帮你比较实现方案，识别潜在风险，安排执行顺序，制定可验证、可调整的行动计划。
+根据已确认的目标比较方案，识别关键约束和返工风险。判断哪些细节现在要弄清、需要谈到什么程度，再安排各阶段的任务和验收标准。
 
 **案例三 · 周末读书会要不要先租场地？**
 
@@ -80,7 +80,9 @@
 2. 有合适的固定时段就借免费场地试办四周，按周记录实际到场人数。若人数不足，先了解缺席原因，调整时段或招募方式。
 3. 只有连续四周每周至少 4 人到场、免费场地难以续借、总开支在预算内且能承担预付费用时，再考虑租场地。
 
-默认只交付方案。需要动手执行时，请明确说明允许执行的范围。
+现在只需弄清场地能否容纳 6 人、可用时段和借用条件。租约细节留到确实需要租场地时再谈。
+
+默认只交付方案。需要动手执行时，请明确说明允许执行的范围。详见 [PLAN 英文原版与中文说明](./plan.md)。
 
 ### @sos · 破解困局
 
